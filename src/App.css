@@ -1,0 +1,108 @@
+/* App-specific styles */
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Ensure full-width sections */
+section {
+  width: 100%;
+}
+
+/* Hero shader animation */
+.hero-shader {
+  will-change: opacity;
+}
+
+/* Code floater animations */
+.code-floater {
+  will-change: transform, opacity;
+}
+
+/* Skill card hover glow */
+.skill-card {
+  will-change: transform, box-shadow;
+}
+
+/* Project card 3D effect */
+.project-card {
+  will-change: transform, opacity;
+}
+
+/* Experience card depth */
+.experience-card {
+  will-change: transform, opacity;
+}
+
+/* Contact card hover */
+.contact-card {
+  will-change: transform, border-color;
+}
+
+/* Timeline line animation */
+.timeline-line {
+  will-change: transform;
+}
+
+/* Stats counter */
+.stat-number {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Profile image 3D effect */
+.about-image {
+  will-change: transform;
+}
+
+/* Navigation glass effect */
+.glass {
+  will-change: backdrop-filter, background-color;
+}
+
+/* Button glow effects */
+.glow-accent {
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.3),
+              0 0 40px rgba(0, 212, 255, 0.2),
+              0 0 60px rgba(0, 212, 255, 0.1);
+}
+
+.glow-accent-subtle {
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.2),
+              0 0 20px rgba(0, 212, 255, 0.1);
+}
+
+/* Text gradient */
+.text-gradient {
+  background: linear-gradient(135deg, #00d4ff 0%, #00a8cc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Responsive typography adjustments */
+@media (max-width: 640px) {
+  .hero-line-1,
+  .hero-line-2 {
+    font-size: 3rem !important;
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .code-floater,
+  .skill-card,
+  .project-card,
+  .experience-card,
+  .contact-card,
+  .about-image {
+    will-change: auto;
+  }
+  
+  .animate-float,
+  .animate-pulse-glow,
+  .animate-code-float,
+  .animate-rotate-slow {
+    animation: none !important;
+  }
+}
